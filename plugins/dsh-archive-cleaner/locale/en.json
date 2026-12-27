@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Archive cleaner",
+    "description": "Permanently deletes one archived session at a time. In the sidebar, choose Filter sessions → Archived only (or All conversations), open the session's ••• menu, choose Permanently delete archived session…, and confirm. The session and its subagent and side-conversation histories are removed from storage; workspace folders and files are not deleted. Requires a session store that supports deletion, such as JSONL."
+  }
+}
